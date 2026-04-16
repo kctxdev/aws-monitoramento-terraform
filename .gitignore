@@ -1,0 +1,7 @@
+# Arquivos e pastas do Terraform que não devem ir para o GitHub
+.terraform/
+*.tfstate
+*.tfstate.backup
+.terraform.tfstate.lock.info
+terraform.tfstate
+*.tfvars
